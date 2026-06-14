@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Empréstimos - BookSmart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        BOOKSMART
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="livros.html">Livros</a>
+        <a href="usuarios.html">Usuários</a>
+        <a href="emprestimos.html">Empréstimos</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <div class="container">
+
+        <h2>Novo Empréstimo</h2>
+
+        <form id="formEmprestimo">
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Usuário"
+                required>
+
+            <input
+                type="text"
+                id="livro"
+                placeholder="Livro"
+                required>
+
+            <input
+                type="date"
+                id="dataEmprestimo"
+                required>
+
+            <button type="submit">
+                Registrar Empréstimo
+            </button>
+
+        </form>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Usuário</th>
+                    <th>Livro</th>
+                    <th>Data</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+
+            <tbody id="listaEmprestimos">
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+<script src="emprestimos.js"></script>
+
+</body>
+</html>
